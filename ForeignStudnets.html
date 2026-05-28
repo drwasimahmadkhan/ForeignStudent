@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sincere Love for Rasoolullah ﷺ</title>
+<style>
+:root{
+  --cream:#fbf7ef;
+  --cream2:#f6efdd;
+  --white:#ffffff;
+  --green:#2e6b55;
+  --green2:#e5f2ec;
+  --green3:#cde6d9;
+  --gold:#bd9650;
+  --gold2:#f3e5c7;
+  --ink:#20342c;
+  --muted:#64756f;
+  --line:#e3d8c5;
+  --shadow:0 24px 70px rgba(36,50,43,.13);
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;overflow:hidden;background:linear-gradient(135deg,#fff 0%,var(--cream) 48%,#f7fff9 100%);color:var(--ink);font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Arial, sans-serif}
+.deck{position:relative;width:100vw;height:100vh;overflow:hidden;isolation:isolate}
+.deck:before{content:"";position:absolute;inset:-20%;background:radial-gradient(circle at 12% 12%,rgba(189,150,80,.16),transparent 30%),radial-gradient(circle at 82% 20%,rgba(46,107,85,.16),transparent 35%),radial-gradient(circle at 70% 92%,rgba(189,150,80,.11),transparent 38%);z-index:-5;animation:bgfloat 16s ease-in-out infinite alternate}
+@keyframes bgfloat{to{transform:translate3d(-1.8vw,1.2vh,0) scale(1.03)}}
+.pattern{position:absolute;inset:0;z-index:-4;opacity:.42;background-image:linear-gradient(30deg,rgba(46,107,85,.07) 12%,transparent 12.7%,transparent 87%,rgba(46,107,85,.07) 87.7%,rgba(46,107,85,.07)),linear-gradient(150deg,rgba(189,150,80,.06) 12%,transparent 12.7%,transparent 87%,rgba(189,150,80,.06) 87.7%,rgba(189,150,80,.06));background-size:72px 124px}
+.slide{position:absolute;inset:0;padding:6.3vh 7.2vw 8.2vh;display:grid;grid-template-rows:auto 1fr;gap:3vh;opacity:0;transform:translate3d(8vw,0,0) scale(.982);filter:blur(9px);transition:opacity .72s ease, transform .72s cubic-bezier(.2,.72,.18,1), filter .72s ease;pointer-events:none}
+.slide.active{opacity:1;transform:translate3d(0,0,0) scale(1);filter:blur(0);pointer-events:auto}
+.slide.exit-left{transform:translate3d(-8vw,0,0) scale(.982);filter:blur(9px)}
+.slide.exit-right{transform:translate3d(8vw,0,0) scale(.982);filter:blur(9px)}
+header{display:flex;align-items:flex-start;justify-content:space-between;gap:2vw;min-height:0}
+.kicker{font-size:1.02vw;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:850;margin-bottom:1vh}
+h1{font-size:5.55vw;line-height:.98;margin:0;letter-spacing:-.055em;color:var(--green);max-width:88vw}
+h2{font-size:3.35vw;line-height:1.08;margin:0;letter-spacing:-.04em;color:var(--green);max-width:83vw}
+.subtitle{font-size:1.48vw;line-height:1.5;color:var(--muted);max-width:68vw;margin-top:2vh}
+.content{display:flex;align-items:center;justify-content:center;min-height:0;width:100%}
+.center{text-align:center;max-width:86vw;margin:auto}
+.two{display:grid;grid-template-columns:1.02fr .98fr;gap:3.5vw;width:100%;align-items:center}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:2vw;width:100%}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:2vw;width:100%}
+.stack{display:grid;gap:2vh;width:100%}
+.card{background:rgba(255,255,255,.82);border:1px solid rgba(189,150,80,.26);box-shadow:var(--shadow);border-radius:30px;padding:3vh 2.25vw;backdrop-filter:blur(8px);position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;left:0;top:0;width:100%;height:5px;background:linear-gradient(90deg,var(--green),var(--gold),transparent);opacity:.75}
+.card h3{margin:.2vh 0 1.35vh;font-size:1.74vw;line-height:1.17;color:var(--green)}
+.card p,.card li{font-size:1.32vw;line-height:1.44;color:var(--ink);margin:.5vh 0}
+.card li{margin:.7vh 0}
+ul{margin:0;padding-left:1.25em}
+.bigline{font-size:2.28vw;line-height:1.33;color:var(--ink);font-weight:730}
+.simple{font-size:1.48vw;line-height:1.55;color:var(--muted)}
+.quote{font-size:2vw;line-height:1.36;color:var(--green);font-weight:720;border-left:8px solid var(--gold);padding-left:2vw}
+.smallref{font-size:1.02vw;color:var(--muted);line-height:1.42}
+.pillrow{display:grid;grid-template-columns:repeat(5,1fr);gap:1.3vh 1vw;width:100%}
+.pill{font-size:1.13vw;line-height:1.25;color:var(--green);background:linear-gradient(135deg,var(--green2),rgba(255,255,255,.88));border:1px solid rgba(46,107,85,.18);padding:1.18vh 1vw;border-radius:999px;font-weight:800;text-align:center;box-shadow:0 12px 32px rgba(46,107,85,.08)}
+.intent-box{display:grid;grid-template-columns:.25fr 1fr;gap:2vw;align-items:center;background:rgba(255,255,255,.82);border:1px solid rgba(189,150,80,.24);box-shadow:var(--shadow);border-radius:34px;padding:4vh 3vw;width:100%}
+.intent-num{width:5.8vw;height:5.8vw;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--green2),var(--gold2));border:1px solid rgba(189,150,80,.32);color:var(--green);font-size:2.2vw;font-weight:900}
+.orb{position:relative;width:28vw;height:28vw;border-radius:50%;display:grid;place-items:center;isolation:isolate}
+.orb:before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 90deg,rgba(46,107,85,.2),var(--green),var(--gold),rgba(46,107,85,.2),var(--green));animation:slowspin 18s linear infinite;box-shadow:0 20px 70px rgba(46,107,85,.16)}
+.orb:after{content:"";position:absolute;inset:1.35vw;border-radius:50%;background:rgba(255,255,255,.94);border:1px solid rgba(189,150,80,.25);box-shadow:inset 0 0 0 12px rgba(229,242,236,.55);z-index:1}
+.orb-text{position:relative;z-index:2;text-align:center;width:70%;font-size:2.08vw;line-height:1.28;color:var(--green);font-weight:850}
+@keyframes slowspin{to{transform:rotate(360deg)}}
+.divider{height:8px;width:18vw;border-radius:999px;background:linear-gradient(90deg,var(--green),var(--gold),var(--green));position:relative;overflow:hidden;margin-top:2.2vh}
+.divider:after{content:"";position:absolute;top:0;bottom:0;width:35%;background:rgba(255,255,255,.6);animation:shine 2.4s ease-in-out infinite}
+@keyframes shine{0%{left:-38%}100%{left:110%}}
+.story{font-size:1.42vw;line-height:1.56;color:var(--ink)}
+.country-title{display:flex;align-items:center;gap:1vw;font-size:2.05vw;font-weight:900;color:var(--green);margin-bottom:1.2vh}
+.country-dot{width:1.1vw;height:1.1vw;border-radius:50%;background:linear-gradient(135deg,var(--green),var(--gold));box-shadow:0 0 0 12px rgba(46,107,85,.08)}
+.verse-card{width:100%;padding:4.2vh 3.2vw;border-radius:34px;background:rgba(255,255,255,.88);border:1px solid rgba(189,150,80,.28);box-shadow:var(--shadow)}
+.arabic{font-family:"Traditional Arabic","Scheherazade New",Georgia,serif;direction:rtl;text-align:right;font-size:2.7vw;line-height:1.72;color:#16251f;margin:0 0 2.4vh}
+.translation{display:grid;grid-template-columns:1fr 1fr;gap:2vw;margin-top:2vh}
+.lang-label{font-size:.95vw;font-weight:900;color:var(--gold);letter-spacing:.13em;text-transform:uppercase;margin-bottom:.8vh}
+.english,.urdu{font-size:1.48vw;line-height:1.5;color:var(--ink)}
+.urdu{direction:rtl;text-align:right;font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq","Segoe UI",Arial,sans-serif;font-size:1.56vw;line-height:1.85}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3vw;width:100%;margin-top:2.2vh}
+.contact{background:rgba(255,255,255,.82);border:1px solid rgba(46,107,85,.13);border-radius:22px;padding:1.6vh 1.1vw;font-size:1.1vw;color:var(--ink);font-weight:720;text-align:center;word-break:break-word}
+.speaker-hero{display:inline-block;margin-top:2.2vh;padding:1.3vh 1.6vw;border-radius:18px;background:linear-gradient(135deg,rgba(229,242,236,.92),rgba(255,255,255,.95));border:1px solid rgba(46,107,85,.16);box-shadow:0 14px 34px rgba(46,107,85,.10);font-size:1.65vw;line-height:1.35;color:var(--green);font-weight:860}
+.speaker-signoff{margin-top:2vh;font-size:1.45vw;line-height:1.35;color:var(--green);font-weight:860;letter-spacing:-.02em}
+.slide5-stack{padding-top:1.8vh}
+.footer{position:absolute;left:7.2vw;right:7.2vw;bottom:3.1vh;display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:1vw;z-index:10}
+.progress{position:absolute;left:0;right:0;bottom:0;height:7px;background:#eadfcb;z-index:10}
+.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--green),var(--gold));transition:width .45s ease}
+.navhint{font-weight:750;color:var(--green)}
+.notes{display:none}
+.fragment{opacity:0;transform:translateY(18px);filter:blur(6px);transition:opacity .55s ease, transform .55s cubic-bezier(.2,.72,.18,1), filter .55s ease}
+.fragment.visible{opacity:1;transform:translateY(0);filter:blur(0)}
+.slide.active .auto-in{animation:autoIn .9s cubic-bezier(.2,.72,.18,1) both}
+@keyframes autoIn{from{opacity:0;transform:translateY(20px);filter:blur(7px)}to{opacity:1;transform:none;filter:blur(0)}}
+@media(max-width:900px){
+ .slide{padding:5vh 5vw 8vh}
+ h1{font-size:10.2vw} h2{font-size:6.4vw}
+ .kicker{font-size:2.5vw}.subtitle,.simple,.card p,.card li,.story,.english,.urdu{font-size:3.25vw}.card h3{font-size:4.2vw}
+ .two,.grid2,.grid3,.translation,.contact-grid{grid-template-columns:1fr}.pillrow{grid-template-columns:repeat(2,1fr)}.pill{font-size:2.8vw}
+ .orb{display:none}.arabic{font-size:6vw}.footer{left:5vw;right:5vw;font-size:2.45vw}.intent-box{grid-template-columns:1fr}.intent-num{width:13vw;height:13vw;font-size:5vw}.speaker-hero{font-size:3.4vw;padding:1.5vh 3vw}.speaker-signoff{font-size:3.2vw}.slide5-stack{padding-top:1.2vh}
+}
+</style>
+</head>
+<body>
+<div class="deck" id="deck">
+  <div class="pattern"></div>
+
+  <!-- Slide 1 notes: Welcome the students warmly. Start with Salam, gratitude, and the main theme. Keep the title slide simple and dignified. -->
+  <section class="slide active">
+    <header><div class="auto-in"><h1>Sincere Love for Rasoolullah ﷺ</h1><p class="subtitle">Character, knowledge, discipline, Dawah, and spiritual growth in student life.</p><div class="speaker-hero">Dr. Wasim Ahmad Khan - AI/ML Lead</div><div class="divider"></div></div></header>
+    <div class="content"><div class="center auto-in"><p class="bigline">Love becomes real when it improves our prayer, manners, studies, humility, and service.</p></div></div>
+    <aside class="notes">Opening: Assalamu Alaikum. I am honored to sit with students who came to Pakistan for knowledge and are also part of Madani Qafila. Today I will speak in simple words about love, character, education, and responsibility.</aside>
+  </section>
+
+  <!-- Slide 2 notes: Acknowledge students from Sri Lanka, Morocco, Somalia and other countries. Appreciate their courage to study away from home. -->
+  <section class="slide">
+    <header><div><div class="kicker">Welcome and purpose</div><h2>You Came for Knowledge</h2></div></header>
+    <div class="content two">
+      <div class="stack">
+        <div class="card fragment"><h3>Welcome</h3><p>You are guests, students, brothers, and seekers of knowledge.</p></div>
+        <div class="card fragment"><h3>Purpose</h3><p>To connect education, Sunnah, character, Dawah, and modern life.</p></div>
+      </div>
+      <div class="orb fragment"><div class="orb-text">Knowledge becomes beautiful when it improves character.</div></div>
+    </div>
+    <aside class="notes">Your journey is not small. Leaving home for studies requires courage. Madani Qafila adds another dimension: learning to improve the self and serve others. The ring moves like light, but the words stay fixed.</aside>
+  </section>
+
+  <!-- Slide 3 notes: Explain student identity in basic English. -->
+  <section class="slide">
+    <header><div><div class="kicker">Students of knowledge</div><h2>A Student Is More Than a Degree Seeker</h2></div></header>
+    <div class="content grid3">
+      <div class="card fragment"><h3>Mind</h3><p>Learn deeply. Ask good questions. Build useful skills.</p></div>
+      <div class="card fragment"><h3>Heart</h3><p>Stay humble. Keep prayer alive. Remember Allah.</p></div>
+      <div class="card fragment"><h3>Character</h3><p>Be honest, respectful, punctual, and helpful.</p></div>
+    </div>
+    <aside class="notes">Example: In university, people may remember your marks, but they remember your manners even more. A Muslim student should be trusted in assignments, time, speech, and friendship.</aside>
+  </section>
+
+  <!-- Slide 4 notes: Explain that love is more than emotions or claims. -->
+  <section class="slide">
+    <header><div><div class="kicker">Love for Rasoolullah ﷺ</div><h2>Love Is Deeper Than Words</h2></div></header>
+    <div class="content two">
+      <div class="quote fragment">True love is not only what we say. It is what our life begins to show.</div>
+      <div class="card fragment"><h3>Love appears in daily life</h3><ul><li>Following Sunnah with respect</li><li>Good manners with people</li><li>Prayer and discipline</li><li>Mercy, humility, and service</li></ul></div>
+    </div>
+    <aside class="notes">Many people can say “I love.” But real love has signs. It changes how we speak, study, deal with parents, teachers, classmates, and strangers.</aside>
+  </section>
+
+  <!-- Slide 5 notes: This is an improved character slide, not only keywords. Use simple student-life examples. -->
+  <section class="slide">
+    <header><div><div class="kicker">Love seen in character</div><h2>From Heart to Habits</h2></div></header>
+    <div class="content">
+      <div class="stack slide5-stack">
+        <div class="intent-box fragment"><div class="intent-num">1</div><div><h3>In speech</h3><p class="simple">Speak softly, avoid hurting people, and keep promises.</p></div></div>
+        <div class="intent-box fragment"><div class="intent-num">2</div><div><h3>In study</h3><p class="simple">Work honestly, avoid cheating, respect teachers, and use time well.</p></div></div>
+        <div class="intent-box fragment"><div class="intent-num">3</div><div><h3>In friendship</h3><p class="simple">Help classmates, protect trust, and make others feel safe.</p></div></div>
+      </div>
+    </div>
+    <aside class="notes">Ask gently: What is one habit that shows good character in university? Help them answer: not cheating, not hurting others, keeping promises, respecting room-mates, keeping the hostel clean.</aside>
+  </section>
+
+  <!-- Slide 6 notes: Quran 3:31 only. Read the Arabic slowly, then give the simple English and Urdu meaning. -->
+  <section class="slide">
+    <header><div><div class="kicker">Quran reflection</div><h2>The Sign of Love</h2></div></header>
+    <div class="content">
+      <div class="verse-card fragment">
+        <p class="arabic">قُلْ إِن كُنتُمْ تُحِبُّونَ اللَّهَ فَاتَّبِعُونِي يُحْبِبْكُمُ اللَّهُ وَيَغْفِرْ لَكُمْ ذُنُوبَكُمْ ۗ وَاللَّهُ غَفُورٌ رَّحِيمٌ</p>
+        <div class="translation">
+          <div><div class="lang-label">English meaning</div><p class="english">Say, “If you love Allah, then follow me. Allah will love you and forgive your sins. And Allah is Most Forgiving, Most Merciful.”</p><p class="smallref">Surah Aal-e-Imran, 3:31</p></div>
+          <div><div class="lang-label">Urdu meaning</div><p class="urdu">اے حبیب! فرما دو کہ اے لوگو! اگر تم اللہ سے محبت کرتے ہو تو میرے فرمانبردار بن جاؤ، اللہ تم سے محبت فرمائے گا اور تمہارے گناہ بخش دے گا، اور اللہ بخشنے والا مہربان ہے۔</p></div>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">Keep this slide focused only on one ayah. Main point: sincere love is connected with following Rasoolullah ﷺ. Say that this is a simple meaning for reflection, not a detailed tafsir.</aside>
+  </section>
+
+  <!-- Slide 7 notes: Deliver the Madinah story slowly, humbly, and naturally. -->
+  <section class="slide">
+    <header><div><div class="kicker">A Madinah memory</div><h2>Dalail-ul-Khayrat and a Young Man from Sudan</h2></div></header>
+    <div class="content">
+      <div class="card">
+        <p class="story fragment">During Hajj, in Madinah, I met a young man from Sudan. He had migrated and was living in Saudi Arabia.</p>
+        <p class="story fragment">I mentioned a Durood book I love: <strong>Dalail-ul-Khayrat Shareef</strong>, written by the Moroccan scholar Imam Muhammad ibn Sulayman al-Jazuli رحمۃ اللہ علیہ.</p>
+        <p class="story fragment">He put his hand in his pocket and took out the same old, worn book. He asked, “Are you talking about this book?” At that moment, tears came into my eyes.</p>
+        <p class="story fragment"><strong>Lesson:</strong> Love for Rasoolullah ﷺ connects hearts across countries, languages, and cultures.</p>
+      </div>
+    </div>
+    <aside class="notes">Connect Morocco, Sudan, Madinah, Pakistan, and the students. Avoid exaggeration. The lesson is that love for Rasoolullah ﷺ is a spiritual language of the Ummah.</aside>
+  </section>
+
+  <!-- Slide 8 notes: Morocco section. Keep it concise and respectful. -->
+  <section class="slide">
+    <header><div><div class="kicker">Spiritual heritage</div><h2>Morocco: Imam al-Jazuli رحمۃ اللہ علیہ</h2></div></header>
+    <div class="content two">
+      <div class="card fragment"><div class="country-title"><span class="country-dot"></span>Contribution</div><p>Imam Muhammad ibn Sulayman al-Jazuli is deeply connected with <strong>Dalail-ul-Khayrat</strong>, a famous collection of Durood and praise of Rasoolullah ﷺ.</p></div>
+      <div class="card fragment"><div class="country-title"><span class="country-dot"></span>Student lesson</div><p>Keep Durood alive. A clean tongue, a soft heart, and regular remembrance can give strength to student life.</p></div>
+    </div>
+    <aside class="notes">Reference in simple words: Imam al-Jazuli was from Morocco and is remembered for Dalail-ul-Khayrat. Do not mention unverified karamat as confirmed historical fact.</aside>
+  </section>
+
+  <!-- Slide 9 notes: Somalia section. Do not overstate any karamat. -->
+  <section class="slide">
+    <header><div><div class="kicker">Spiritual heritage</div><h2>Somalia: Shaykh Uways al-Barawi رحمۃ اللہ علیہ</h2></div></header>
+    <div class="content two">
+      <div class="card fragment"><div class="country-title"><span class="country-dot"></span>Contribution</div><p>Shaykh Uways al-Barawi is remembered as a Somali scholar, spiritual teacher, and poet whose works praised Rasoolullah ﷺ, strengthened Islamic learning in East Africa, and made Islam a living part of everyday life across East Africa.</p></div>
+      <div class="card fragment"><div class="country-title"><span class="country-dot"></span>Student lesson</div><p>Knowledge should not stay only in books. It should bring life to hearts, communities, and service.</p></div>
+    </div>
+    <aside class="notes">Use careful wording: “is remembered as” and “traditionally respected.” Avoid political details and avoid unverified miracle claims.</aside>
+  </section>
+
+  <!-- Slide 10 notes: Sri Lanka section. Keep it academic and motivational. -->
+  <section class="slide">
+    <header><div><div class="kicker">Spiritual heritage</div><h2>Sri Lanka: M. C. Siddi Lebbe</h2></div></header>
+    <div class="content two">
+      <div class="card fragment"><div class="country-title"><span class="country-dot"></span>Contribution</div><p>Muhammad Cassim Siddi Lebbe is remembered as a Sri Lankan Muslim educationist, reformer, writer, and community leader.</p></div>
+      <div class="card fragment"><div class="country-title"><span class="country-dot"></span>Student lesson</div><p>Education can protect faith, identity, confidence, and service to society.</p></div>
+    </div>
+    <aside class="notes">Keep the slide ready to present. Do not say “you tell them.” Only explain the lesson and honor Sri Lankan Muslim educational heritage.</aside>
+  </section>
+
+  <!-- Slide 11 notes: Connect Madani Qafila with self-reform. -->
+  <section class="slide">
+    <header><div><div class="kicker">Dawat-e-Islami and Madani Qafila</div><h2>A Journey Outside and Inside</h2></div></header>
+    <div class="content two">
+      <div class="quote fragment">A Madani Qafila is not only travel from one place to another. It is also a journey towards better character.</div>
+      <div class="card fragment"><h3>What it teaches</h3><ul><li>Brotherhood and respect</li><li>Prayer and Sunnah</li><li>Dawah with kindness</li><li>Self-accountability</li><li>Service to others</li></ul></div>
+    </div>
+    <aside class="notes">When they return to university, encourage them to carry the Qafila inside their habits: better speech, prayer discipline, helpfulness, and respect.</aside>
+  </section>
+
+  <!-- Slide 12 notes: Connect AI and ethics in simple English. -->
+  <section class="slide">
+    <header><div><div class="kicker">Education, AI, and ethics</div><h2>Modern Knowledge Needs a Clean Heart</h2></div></header>
+    <div class="content grid2">
+      <div class="card fragment"><h3>AI can help</h3><p>Learning, research, medicine, translation, accessibility, and productivity.</p></div>
+      <div class="card fragment"><h3>AI can harm</h3><p>Cheating, fake content, laziness, privacy issues, and unfair use.</p></div>
+      <div class="card fragment"><h3>Muslim student rule</h3><p>Use technology with truth, responsibility, and service.</p></div>
+      <div class="card fragment"><h3>Real success</h3><p>Skill plus sincerity. Intelligence plus character.</p></div>
+    </div>
+    <aside class="notes">Example: Do not use AI to cheat in assignments. Use it to understand, revise, translate difficult concepts, and serve people better. Ethics must guide technology.</aside>
+  </section>
+
+  <!-- Slide 13 notes: Ambassadorship: country, family, Islam. -->
+  <section class="slide">
+    <header><div><div class="kicker">International students as ambassadors</div><h2>You Represent More Than Yourself</h2></div></header>
+    <div class="content grid3">
+      <div class="card fragment"><h3>Your Family</h3><p>Make them proud through discipline and respect.</p></div>
+      <div class="card fragment"><h3>Your Country</h3><p>Show the beauty of your culture through good conduct.</p></div>
+      <div class="card fragment"><h3>Your Deen</h3><p>Let people see Islam through mercy, honesty, and manners.</p></div>
+    </div>
+    <aside class="notes">Question to ask: How can a student show Islam without giving a lecture? Expected answers: kindness, honesty, cleanliness, patience, helpfulness, respectful speech.</aside>
+  </section>
+
+  <!-- Slide 14 notes: Ameer-e-Ahl-e-Sunnat slides are placed second last as requested. Keep the tone humble and balanced. -->
+  <section class="slide">
+    <header><div><div class="kicker">Personal reflection</div><h2>Why I Respect Ameer-e-Ahl-e-Sunnat</h2></div></header>
+    <div class="content two">
+      <div class="card fragment"><h3>My heart’s reason</h3><p>I love Rasoolullah ﷺ. When I see someone calling people towards Sunnah, Dawah, Islah, prayer, and good character, respect naturally grows in my heart.</p></div>
+      <div class="card fragment"><h3>With humility</h3><p>I do not force my personal feelings on anyone. I share them as a respectful personal reflection.</p></div>
+    </div>
+    <aside class="notes">Say humbly: My love for Ameer-e-Ahl-e-Sunnat is connected with his love for Rasoolullah ﷺ and his service through Dawat-e-Islami. Spiritual insight and firasat of pious people are discussed in Islamic books, but we speak carefully and without exaggeration.</aside>
+  </section>
+
+  <!-- Slide 15 notes: Leadership and service through Sunnah, Dawah, and Islah. -->
+  <section class="slide">
+    <header><div><div class="kicker">Leadership and service</div><h2>Love That Creates Reform</h2></div></header>
+    <div class="content grid3">
+      <div class="card fragment"><h3>Sunnah</h3><p>Calling people to live closer to the Prophetic way.</p></div>
+      <div class="card fragment"><h3>Dawah</h3><p>Neki ki Dawat with softness, respect, and wisdom.</p></div>
+      <div class="card fragment"><h3>Islah</h3><p>Helping people improve prayer, manners, habits, and intentions.</p></div>
+    </div>
+    <aside class="notes">Avoid over-praise. Say: A true leader is not only known by words, but by lifelong service, discipline, and the positive change he encourages in people.</aside>
+  </section>
+
+  <!-- Slide 16 notes: Close with dua-style motivation and share contact details. -->
+  <section class="slide">
+    <header><div><div class="kicker">Closing message</div><h2>Knowledge, Sunnah, Character, and Service</h2></div></header>
+    <div class="content">
+      <div class="center">
+        <div class="card fragment"><p class="bigline">May our love for Rasoolullah ﷺ become visible in our prayer, manners, learning, humility, and service.</p></div>
+        <div class="contact-grid fragment">
+          <div class="contact">+923224645667</div>
+          <div class="contact">drwasimahmadkhan@gmail.com</div>
+          <div class="contact">pk.linkedin.com/in/wasimahmadkhan</div>
+        </div>
+        <div class="speaker-signoff fragment">Dr. Wasim Ahmad Khan - AI/ML Lead</div>
+      </div>
+    </div>
+    <aside class="notes">Closing: Thank them, make a short dua, and invite them to carry the message into student life. Ask: What is one good habit you will take back to university?</aside>
+  </section>
+
+  <div class="footer"><span id="count">1 / 16</span><span class="navhint"></span></div>
+  <div class="progress"><span id="bar"></span></div>
+</div>
+
+<script>
+(function(){
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const count = document.getElementById('count');
+  const bar = document.getElementById('bar');
+  let index = 0;
+
+  function fragments(slide){ return Array.from(slide.querySelectorAll('.fragment')); }
+  function resetFragments(slide){ fragments(slide).forEach(el => el.classList.remove('visible')); }
+  function revealNext(){
+    const hidden = fragments(slides[index]).find(el => !el.classList.contains('visible'));
+    if(hidden){ hidden.classList.add('visible'); return true; }
+    return false;
+  }
+  function revealAll(slide){ fragments(slide).forEach(el => el.classList.add('visible')); }
+  function updateFooter(){
+    count.textContent = (index + 1) + ' / ' + slides.length;
+    bar.style.width = ((index + 1) / slides.length * 100) + '%';
+  }
+  function show(target){
+    if(target < 0 || target >= slides.length) return;
+    const current = slides[index];
+    const next = slides[target];
+    const forward = target > index;
+    current.classList.remove('active','exit-left','exit-right');
+    current.classList.add(forward ? 'exit-left' : 'exit-right');
+    resetFragments(current);
+    index = target;
+    slides.forEach((s,n)=>{
+      if(n !== index) s.classList.remove('active');
+    });
+    next.classList.remove('exit-left','exit-right');
+    next.classList.add('active');
+    resetFragments(next);
+    updateFooter();
+  }
+  function next(){ if(!revealNext()) show(index + 1); }
+  function prev(){ show(index - 1); }
+
+  document.addEventListener('keydown', e => {
+    if(['ArrowRight','PageDown',' '].includes(e.key)){ e.preventDefault(); next(); }
+    if(['ArrowLeft','PageUp'].includes(e.key)){ e.preventDefault(); prev(); }
+    if(e.key === 'Home'){ e.preventDefault(); show(0); }
+    if(e.key === 'End'){ e.preventDefault(); show(slides.length - 1); }
+    if(e.key === 'Enter'){ e.preventDefault(); next(); }
+    if(e.key.toLowerCase() === 'r'){ resetFragments(slides[index]); }
+    if(e.key.toLowerCase() === 'a'){ revealAll(slides[index]); }
+  });
+  document.addEventListener('click', e => {
+    if(e.clientX > window.innerWidth * 0.82) next();
+    if(e.clientX < window.innerWidth * 0.18) prev();
+  });
+  updateFooter();
+})();
+</script>
+</body>
+</html>
